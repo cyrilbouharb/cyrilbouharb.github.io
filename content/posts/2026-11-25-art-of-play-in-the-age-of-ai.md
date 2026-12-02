@@ -3,8 +3,8 @@ title: "Art of play in the age of AI"
 date: 2026-11-25
 tags: ["Copilot", "GitHub", "ML", "Data & AI", "Agentic RAG", "AI Agents"]
 categories: ["analysis"]
-source_url: "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/"
-description: "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers.
+source_url: "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/"
+description: "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.
 The post Art of play in the age of AI"
 ---
 
@@ -45,7 +45,7 @@ Imagine just a year or two ago wanting to dabble with machine learning. You tota
 2. In this era of development now, we’re starting to get a taste of that again.
 3. For the last four years at GitHub Universe, we’ve had hackable conference badges.
 4. The tinkering we’ve seen with the badges has been amazing.
-5. #GitHubUniverse https://t.co/Qy5wYPqXf5— Connie Xu (@conniecodes)October 28, 2026.
+5. Hacking the GitHub Universe Badge with these 3 apps that I made!! #GitHubUniversehttps://t.co/Qy5wYPqXf5.
 
 
 ## Why This Matters
@@ -67,6 +67,6 @@ The technical evolution of Copilot is fascinating from an AI systems perspective
 
 ---
 
-📖 **[Read the original article](https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/)** for the full details and official documentation.
+📖 **[Read the original article](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)** for the full details and official documentation.
 
 *Written by Cyril Bou-Harb — Solution Engineer, Cloud & AI at Microsoft. Opinions and analysis are my own and do not represent Microsoft's official position.*

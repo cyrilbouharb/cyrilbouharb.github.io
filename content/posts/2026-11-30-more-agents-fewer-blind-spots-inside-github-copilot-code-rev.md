@@ -3,7 +3,7 @@ title: "More agents, fewer blind spots: Inside GitHub Copilot code review"
 date: 2026-11-30
 tags: ["Copilot", "GitHub Copilot", "GitHub", "OpenAI", "LLM", "AI Agents"]
 categories: ["analysis"]
-source_url: "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+source_url: "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
 description: "How Copilot code review combines independent AI reviewers to find more bugs with less noise.
 The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blo"
 ---
@@ -67,6 +67,6 @@ The technical evolution of Copilot is fascinating from an AI systems perspective
 
 ---
 
-📖 **[Read the original article](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)** for the full details and official documentation.
+📖 **[Read the original article](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)** for the full details and official documentation.
 
 *Written by Cyril Bou-Harb — Solution Engineer, Cloud & AI at Microsoft. Opinions and analysis are my own and do not represent Microsoft's official position.*

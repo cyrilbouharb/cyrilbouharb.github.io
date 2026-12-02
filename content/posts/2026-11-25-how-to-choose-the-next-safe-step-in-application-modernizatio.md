@@ -3,7 +3,7 @@ title: "How to choose the next safe step in application modernization"
 date: 2026-11-25
 tags: ["Copilot", "GitHub Copilot", "GitHub", "Data & AI", "Architecture", "AI Agents"]
 categories: ["analysis"]
-source_url: "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+source_url: "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
 description: "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.
 The post How to choose the next safe step in application moderniz"
 ---
@@ -67,6 +67,6 @@ The technical evolution of Copilot is fascinating from an AI systems perspective
 
 ---
 
-📖 **[Read the original article](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/)** for the full details and official documentation.
+📖 **[Read the original article](https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/)** for the full details and official documentation.
 
 *Written by Cyril Bou-Harb — Solution Engineer, Cloud & AI at Microsoft. Opinions and analysis are my own and do not represent Microsoft's official position.*
