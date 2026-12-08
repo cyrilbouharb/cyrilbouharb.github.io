@@ -115,7 +115,10 @@
     "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
     "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+    "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
   ],
   "published_hashes": [
     "971c2a6056940afb",
@@ -233,6 +236,9 @@
     "b972b6e5c46914ab",
     "f1cc6317a0ededab",
     "9c60ae96c5680390",
-    "a631707a165c2178"
+    "a631707a165c2178",
+    "ec2a059c7508ed0f",
+    "1455ed06d168b2b5",
+    "a0bc238f53fc8d13"
   ]
 }
