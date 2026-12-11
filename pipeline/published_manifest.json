@@ -119,7 +119,8 @@
     "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
     "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+    "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+    "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/"
   ],
   "published_hashes": [
     "971c2a6056940afb",
@@ -241,6 +242,7 @@
     "ec2a059c7508ed0f",
     "1455ed06d168b2b5",
     "a0bc238f53fc8d13",
-    "a193d71ff138ef38"
+    "a193d71ff138ef38",
+    "554cbda8785e4ded"
   ]
 }
