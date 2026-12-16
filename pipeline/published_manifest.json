@@ -124,7 +124,8 @@
     "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
     "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
     "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
-    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
   ],
   "published_hashes": [
     "971c2a6056940afb",
@@ -251,6 +252,7 @@
     "319db5feec3109fb",
     "61b5145347db7e0a",
     "35c88c91b2517928",
-    "e1430ad15c8a9c93"
+    "e1430ad15c8a9c93",
+    "8b3ae0f2ad6b9568"
   ]
 }
